@@ -1,0 +1,9 @@
+<!--
+  Copyright (c) 2026, KillLock. All rights reserved.
+  Licensed under the Communism Code License 1.0 (see LICENSE.txt).
+-->
+<node oor:name="writer8_arc">
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Text Document (FreeArc)</value>
+		</prop>
+	</node>

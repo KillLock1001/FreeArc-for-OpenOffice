@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2026, KillLock. All rights reserved.
+     Licensed under the Communism Code License 1.0 (see LICENSE.txt). -->
+<components xmlns="http://openoffice.org/2010/uno-components">
+  <component uri="freearc.dll" loader="com.sun.star.loader.SharedLibrary">
+    <implementation name="com.sun.star.comp.filter.FreeArcFilter">
+      <service name="com.sun.star.document.ExportFilter"/>
+      <service name="com.sun.star.document.ImportFilter"/>
+    </implementation>
+  </component>
+</components>

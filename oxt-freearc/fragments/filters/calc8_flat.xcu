@@ -1,0 +1,11 @@
+<node oor:name="calc8_flat" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>calc8_flat</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>calc8_flat</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.sheet.SpreadsheetDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Spreadsheet (Flat XML)</value></prop>
+</node>

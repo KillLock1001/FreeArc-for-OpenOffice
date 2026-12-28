@@ -1,0 +1,12 @@
+<node oor:name="chart8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodcarc</value></prop>
+	<prop oor:name="Extensions"><value>fodcarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.chart-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>chart8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Chart Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Chart 8 Flat Arc</value></prop>
+</node>

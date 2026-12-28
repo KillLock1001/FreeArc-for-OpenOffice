@@ -1,0 +1,12 @@
+<node oor:name="draw8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodg</value></prop>
+	<prop oor:name="Extensions"><value>fodg</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.graphics-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>draw8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Drawing (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Draw 8 Flat</value></prop>
+</node>

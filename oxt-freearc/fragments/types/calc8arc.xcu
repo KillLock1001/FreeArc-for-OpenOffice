@@ -1,0 +1,16 @@
+<!--
+  Copyright (c) 2026, KillLock. All rights reserved.
+  Licensed under the Communism Code License 1.0 (see LICENSE.txt).
+-->
+<node oor:name="calc8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.odsarc</value></prop>
+		<prop oor:name="Extensions"><value>odsarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.spreadsheet.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>calc8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Spreadsheet (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Calc 8 Arc</value></prop>
+	</node>

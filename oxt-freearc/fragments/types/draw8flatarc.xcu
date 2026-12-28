@@ -1,0 +1,12 @@
+<node oor:name="draw8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodgarc</value></prop>
+	<prop oor:name="Extensions"><value>fodgarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.graphics-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>draw8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Drawing Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Draw 8 Flat Arc</value></prop>
+</node>

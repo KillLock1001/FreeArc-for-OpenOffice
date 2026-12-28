@@ -1,0 +1,12 @@
+<node oor:name="math8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodf</value></prop>
+	<prop oor:name="Extensions"><value>fodf</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.formula-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>math8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Formula (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Math 8 Flat</value></prop>
+</node>

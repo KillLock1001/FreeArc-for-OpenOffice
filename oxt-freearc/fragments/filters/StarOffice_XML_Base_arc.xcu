@@ -1,0 +1,14 @@
+<!--
+  Copyright (c) 2026, KillLock. All rights reserved.
+  Licensed under the Communism Code License 1.0 (see LICENSE.txt).
+-->
+<node oor:name="StarOffice_XML_Base_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT OWN ENCRYPTION</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>StarOffice XML (Base)</value></prop>
+		<prop oor:name="FileFormatVersion"><value>6800</value></prop>
+		<prop oor:name="Type"><value>star8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.sdb.OfficeDatabaseDocument</value></prop>
+	</node>

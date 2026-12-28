@@ -1,0 +1,16 @@
+<!--
+  Copyright (c) 2026, KillLock. All rights reserved.
+  Licensed under the Communism Code License 1.0 (see LICENSE.txt).
+-->
+<node oor:name="star8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>private:factory/sdatabase*</value></prop>
+		<prop oor:name="Extensions"><value>odbarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.base.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>StarOffice_XML_Base_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Database (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>StarBase 8 Arc</value></prop>
+	</node>

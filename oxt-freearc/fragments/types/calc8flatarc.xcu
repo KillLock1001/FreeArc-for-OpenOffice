@@ -1,0 +1,12 @@
+<node oor:name="calc8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodsarc</value></prop>
+	<prop oor:name="Extensions"><value>fodsarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.spreadsheet-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>calc8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Spreadsheet Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Calc 8 Flat Arc</value></prop>
+</node>

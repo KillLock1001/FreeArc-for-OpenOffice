@@ -1,0 +1,91 @@
+Лицензия «Коммунизм Код Лицензия» 1.0 (пятипунктная)
+
+Copyright (c) [2026], [KillLock] Все права защищены.
+
+Распространение и использование в исходной и бинарной формах, с
+модификацией или без неё, разрешается при соблюдении следующих условий:
+
+1. При распространении исходного кода должны сохраняться вышеуказанное
+уведомление об авторских правах, данный список условий и следующий
+отказ от гарантий.
+
+2. При распространении в бинарной форме должны воспроизводиться
+вышеуказанное уведомление об авторских правах, данный список условий и
+следующий отказ от гарантий в документации и/или других материалах,
+поставляемых с распространением.
+
+3. Ни имя правообладателя, ни имена его участников не могут быть
+использованы для поддержки или продвижения продуктов, производных от
+данного программного обеспечения, без предварительного письменного
+разрешения.
+
+4. Коммерческим использованием считается любое использование Программы юридическим лицом, индивидуальным предпринимателем или физическим лицом в рамках предпринимательской деятельности, направленной на систематическое получение прибыли, а также использование государственными органами и учреждениями в служебных целях. Использование исходного кода или бинарной формы каждая копия оплачивается. Одной оплаченной копией считается установка Программы на одно физическое или виртуальное устройство (или один экземпляр контейнера), используемое одной организацией. Изменение цены в данной лицензии для данного программного обеспечения не ведет к смене номера лицензии. Цена фиксируется на момент оплаты и не меняется для уже оплаченных копий. Цена 5 долларов сша, оплата через донат. Для новых копий действует цена, указанная на сайте на момент оплаты. Только предоплата перед использованием. Изменение актуальной не требует доплаты или возвращение денежных средств для уже купленных копий.
+По письменному запросу правообладателя организация обязана в течение 30 дней предоставить письменное подтверждение количества используемых копий. Не предоставление подтверждения считается использованием без оплаты.
+
+5. Некоммерческое (бесплатное) — личное, семейное, домашнее использование физлицами, использование госучреждениями в социальных целях (образование, наука, медицина, культура). А так же также госорганами в странах не имеющих частной собственности (коммунизм/социализм).
+
+ДАННОЕ ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ ПРЕДОСТАВЛЯЕТСЯ ПРАВООБЛАДАТЕЛЯМИ И
+УЧАСТНИКАМИ «КАК ЕСТЬ» (AS IS), БЕЗ КАКИХ-ЛИБО ЯВНЫХ ИЛИ ПОДРАЗУМЕВАЕМЫХ
+ГАРАНТИЙ, ВКЛЮЧАЯ, НО НЕ ОГРАНИЧИВАЯСЬ, ПОДРАЗУМЕВАЕМЫЕ ГАРАНТИИ
+ТОВАРНОЙ ПРИГОДНОСТИ И ПРИГОДНОСТИ ДЛЯ КОНКРЕТНОЙ ЦЕЛИ. НИ В КОЕМ СЛУЧАЕ
+ПРАВООБЛАДАТЕЛИ ИЛИ УЧАСТНИКИ НЕ НЕСУТ ОТВЕТСТВЕННОСТИ ЗА ЛЮБЫЕ ПРЯМЫЕ,
+КОСВЕННЫЕ, СЛУЧАЙНЫЕ, ОСОБЫЕ, ПРИМЕРНЫЕ ИЛИ ПОСЛЕДУЮЩИЕ УБЫТКИ
+(ВКЛЮЧАЯ, НО НЕ ОГРАНИЧИВАЯСЬ, ПРИОБРЕТЕНИЕ ЗАМЕНЯЮЩИХ ТОВАРОВ ИЛИ УСЛУГ;
+ПОТЕРЮ ДАННЫХ ИЛИ ПРИБЫЛИ; ПРЕКРАЩЕНИЕ ДЕЯТЕЛЬНОСТИ), КАКИМ БЫ ОБРАЗОМ ОНИ
+НИ БЫЛИ ВЫЗВАНЫ И НА КАКОЙ БЫ ТЕОРИИ ОТВЕТСТВЕННОСТИ НИ ОСНОВЫВАЛИСЬ
+(ДОГОВОР, СТРОГАЯ ОТВЕТСТВЕННОСТЬ ИЛИ ПРАВОНАРУШЕНИЕ, ВКЛЮЧАЯ ХАЛАТНОСТЬ
+ИЛИ ИНОЕ), ВОЗНИКШИЕ КАКИМ-ЛИБО ОБРАЗОМ ИЗ ИСПОЛЬЗОВАНИЯ ДАННОГО
+ПРОГРАММНОГО ОБЕСПЕЧЕНИЯ, ДАЖЕ ЕСЛИ БЫЛО СООБЩЕНО О ВОЗМОЖНОСТИ ТАКИХ
+УБЫТКОВ.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Communism Code License 1.0 (five-point)
+Copyright (c) [2026], [KillLock] All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+this list of conditions and the following disclaimer in the documentation
+and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+4. Commercial use is any use of the Program by a legal entity, an individual entrepreneur, or an individual within the scope of business activity aimed at systematically making a profit, as well as use by government bodies and institutions for official purposes. Each use of the source code or binary form is paid for. One paid copy is considered the installation of the Program on one physical or virtual device (or one container instance) used by one organization. A change in the price under this license for this software does not change the license number. The price is fixed at the moment of payment and does not change for already paid copies. The price is 5 US dollars per copy, payment is made via donation. For new copies, the price listed on the website at the moment of payment applies. Only prepayment before use. A change in the current price does not require additional payment or refunds for already purchased copies. Upon a written request from the copyright holder, an organization must provide written confirmation of the number of copies in use within 30 days. Failure to provide confirmation is considered use without payment.
+5. Non-commercial (free of charge) use — personal, family, and household use by individuals, use by government institutions for social purposes (education, science, medicine, culture). As well as use by government bodies in countries without private property (communism/socialism).
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.

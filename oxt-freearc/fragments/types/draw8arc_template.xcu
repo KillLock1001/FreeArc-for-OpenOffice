@@ -1,0 +1,16 @@
+<!--
+  Copyright (c) 2026, KillLock. All rights reserved.
+  Licensed under the Communism Code License 1.0 (see LICENSE.txt).
+-->
+<node oor:name="draw8arc_template" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.otgarc</value></prop>
+		<prop oor:name="Extensions"><value>otgarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.graphics-template.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>draw8_arc_template</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Drawing Template (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Draw 8 Arc Template</value></prop>
+	</node>

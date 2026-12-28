@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data oor:package="org.openoffice.TypeDetection" oor:name="Filter"
+                    xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <node oor:name="Filters"><node oor:name="calc8_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>calc8</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>calc8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.sheet.SpreadsheetDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Spreadsheet (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="calc8_arc_template" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT TEMPLATE ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>calc8_template</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>calc8arc_template</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.sheet.SpreadsheetDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Spreadsheet Template (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="calc8_flat" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>calc8_flat</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>calc8_flat</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.sheet.SpreadsheetDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Spreadsheet (Flat XML)</value></prop>
+</node>
+<node oor:name="calc8_flat_arc" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>calc8_flat_arc</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>calc8_flat_arc</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.sheet.SpreadsheetDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Spreadsheet Flat XML (FreeArc)</value></prop>
+</node>
+<node oor:name="chart8_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>chart8</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>chart8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.chart2.ChartDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Chart (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="chart8_flat" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>chart8_flat</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>chart8_flat</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.chart2.ChartDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Chart (Flat XML)</value></prop>
+</node>
+<node oor:name="chart8_flat_arc" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>chart8_flat_arc</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>chart8_flat_arc</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.chart2.ChartDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Chart Flat XML (FreeArc)</value></prop>
+</node>
+<node oor:name="draw8_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>draw8</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>draw8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.drawing.DrawingDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Drawing (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="draw8_arc_template" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT TEMPLATE ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>draw8_template</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>draw8arc_template</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.drawing.DrawingDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Drawing Template (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="draw8_flat" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>draw8_flat</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>draw8_flat</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.drawing.DrawingDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Drawing (Flat XML)</value></prop>
+</node>
+<node oor:name="draw8_flat_arc" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>draw8_flat_arc</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>draw8_flat_arc</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.drawing.DrawingDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Drawing Flat XML (FreeArc)</value></prop>
+</node>
+<node oor:name="impress8_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>impress8</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>impress8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.presentation.PresentationDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Presentation (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="impress8_arc_template" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT TEMPLATE ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>impress8_template</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>impress8arc_template</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.presentation.PresentationDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Presentation Template (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="impress8_flat" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>impress8_flat</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>impress8_flat</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.presentation.PresentationDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Presentation (Flat XML)</value></prop>
+</node>
+<node oor:name="impress8_flat_arc" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>impress8_flat_arc</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>impress8_flat_arc</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.presentation.PresentationDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Presentation Flat XML (FreeArc)</value></prop>
+</node>
+<node oor:name="math8_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>math8</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>math8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.formula.FormulaProperties</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Formula (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="math8_flat" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>math8_flat</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>math8_flat</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.formula.FormulaProperties</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Formula (Flat XML)</value></prop>
+</node>
+<node oor:name="math8_flat_arc" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>math8_flat_arc</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>math8_flat_arc</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.formula.FormulaProperties</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Formula Flat XML (FreeArc)</value></prop>
+</node>
+<node oor:name="StarOffice_XML_Base_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT OWN ENCRYPTION</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>StarOffice XML (Base)</value></prop>
+		<prop oor:name="FileFormatVersion"><value>6800</value></prop>
+		<prop oor:name="Type"><value>star8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.sdb.OfficeDatabaseDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Database (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="writer8_arc" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>writer8</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>writer8arc</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.text.TextDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Text Document (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="writer8_arc_template" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT TEMPLATE ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>writer8_template</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>writer8arc_template</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.text.TextDocument</value></prop>
+	
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Text Template (FreeArc)</value>
+		</prop>
+	</node>
+<node oor:name="writer8_flat" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>writer8_flat</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>writer8_flat</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.text.TextDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Text (Flat XML)</value></prop>
+</node>
+<node oor:name="writer8_flat_arc" oor:op="replace">
+	<prop oor:name="Flags"><value>IMPORT EXPORT ALIEN 3RDPARTYFILTER</value></prop>
+	<prop oor:name="UIComponent"/>
+	<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+	<prop oor:name="UserData"><value>writer8_flat_arc</value></prop>
+	<prop oor:name="FileFormatVersion"><value>0</value></prop>
+	<prop oor:name="Type"><value>writer8_flat_arc</value></prop>
+	<prop oor:name="TemplateName"/>
+	<prop oor:name="DocumentService"><value>com.sun.star.text.TextDocument</value></prop>
+	<prop oor:name="UIName"><value xml:lang="en-US">ODF Text Flat XML (FreeArc)</value></prop>
+</node>
+  </node>
+</oor:component-data>

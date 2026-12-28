@@ -1,0 +1,22 @@
+360:                 SvtSaveOptions aSaveOpt;
+361:                 SvtSaveOptions::ODFDefaultVersion nDefVersion = aSaveOpt.GetODFDefaultVersion();
+367:                 // the default values, that should be used for ODF1.1 and older formats
+372:                 if ( nDefVersion >= SvtSaveOptions::ODFVER_012 )
+376:                         // older versions can not have this property set, it exists only starting from ODF1.2
+377:                         xProps->setPropertyValue( ::rtl::OUString::createFromAscii( "Version" ), uno::makeAny( ODFVER_012_TEXT ) );
+383:                     if ( !aSaveOpt.IsUseSHA1InODF12() )
+388:                     if ( !aSaveOpt.IsUseBlowfishInODF12() )
+843:             if ( xHandler.is() && !SFX_APP()->Get_Impl()->bODFVersionWarningLater )
+853:                     // Custom Property "ODFVersion" does not exist
+860:                         // ODF version greater than 1.2 - added some decimal places to be safe against floating point conversion errors (hack)
+888:                             SFX_APP()->Get_Impl()->bODFVersionWarningLater = true;
+1198:             SvtSaveOptions aSaveOpt;
+1199:             SvtSaveOptions::ODFDefaultVersion nVersion = aSaveOpt.GetODFDefaultVersion();
+1201:             ::rtl::OUString aODFVersion;
+1205:                 xPropSet->getPropertyValue( ::rtl::OUString( RTL_CONSTASCII_USTRINGPARAM( "Version" ) ) ) >>= aODFVersion;
+1214:                                    (aODFVersion.equals( ODFVER_012_TEXT ) && nVersion == SvtSaveOptions::ODFVER_011) ||
+1215:                                    (!aODFVersion.getLength() && nVersion >= SvtSaveOptions::ODFVER_012)
+1250:             const sal_Bool bDoBackup = SvtSaveOptions().IsBackup();
+1604:         // if ODF version of oasis format changes on saving the signature should not be preserved
+1618:                 // get the ODF version of the new medium
+2841:     if( SFX_ITEM_SET != aParams->GetItemState(SID_UNPACK) && SvtSaveOptions().IsSaveUnpacked() )

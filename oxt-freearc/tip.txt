@@ -1,0 +1,124 @@
+1. Добавить в меню выбора варианты odfarc такие как odtarc и т.д. для всех форматов odf которые используют zip контейнер (сделано как для плагина так и помоему для кода аоо).
+2. Затея с плагином который сохраняет в freearc частично проволилась так как таблицы и другие дополнительные данные не открываются плагином. Поэтому меняем стратегию сохраняем штатным zip но без сжатия (не сработало сжатие жестко задано но все равно эффект есть одтарк с 18% сжимает лучше чем зип) в стандартный формат. arc находит файл и пережимает его в odfarc. Поскольку zip не сжимает то сжатие будет как если бы сжатие было без зип. цепочка такая ооо - зип без сжатия - одт и другие форматы - фриарк - odtarc. распаковка в обратном порядке - ооо всегда получает свой одт зип проблема решена.
+2.1 есть форматы fodt xml они замена odt odf это то что нам нужно. Вся инфраструктура есть надо только прописать дополнительные варианты в меню сами fodt и все другие форматыдополнительно прописываем fodtarc который нам и нужен. схема точно такая же как odt и другими odf fodt и другие форматы - freearc - fodtarc и все другие форматы.
+3. Перенести портативный архиватор в новую версию ooo (сделано).
+
+да я дописал дополнительный вариант в тип.тхт реализация такая же как для одт - регистрируем в меню выбора фодт и другие форматы этого типа для остальных приложений калк и т.д. и фодтарк и другие форматы для других приложений ооо, перехватываем во временной папке сжимаем переименовываем фодт в фодтарк и все остальные форматы хмл этого семейства так же.
+
+Кеш кольцевой поэтому ведем дневник log.txt
+
+Папка проекта C:\Users\Lenovo\Documents\openoffice
+Файл для подсказки C:\Users\Lenovo\Documents\openoffice\tip.txt
+Файл для дневника C:\Users\Lenovo\Documents\openoffice\log.txt
+Консольный архиватор C:\Users\Lenovo\Documents\openoffice\FreeArc-portable-0.666-win32\bin\Arc.exe
+Папка с исходниками только для чтения ООО C:\Users\Lenovo\Documents\openoffice\aoo-4.1.17
+Папка с изменеными исходниками C:\Users\Lenovo\Documents\openoffice\aoo
+Настройки архиватора -mx -ld1600m -rr18 (защита от повреждений 18%)
+
+первод на 32 бит
+call "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvarsall.bat" x86
+
+компиляция длл смд
+cd /d C:\Users\Lenovo\Documents\openoffice\aoo\main\filter\source\freearc
+call "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvarsall.bat" x86
+cl /LD /EHsc /MD /DWNT /DCPPU_ENV=msci /DSAL_MAX_ENUM=0x7fffffff /D_CRT_SECURE_NO_WARNINGS /DSAL_DLLIMPLEMENTATION ^
+   /I"C:\OpenOffice_4.1.17_SDK\include" ^
+   /I"C:\OpenOffice_4.1.17_SDK\includecpp" ^
+   FreeArcFilter.cxx genericfilter.cxx ^
+   /link /OUT:"C:\Users\Lenovo\Documents\openoffice\oxt-freearc\freearc.dll" ^
+   /LIBPATH:"C:\OpenOffice_4.1.17_SDK\lib" ^
+   icppu.lib icppuhelper.lib isal.lib isalhelper.lib ireg.lib
+
+сборка плагина повершел
+Get-Process soffice* -ErrorAction SilentlyContinue | Stop-Process -Force
+Start-Sleep 2
+Remove-Item -Recurse -Force "$env:APPDATA\OpenOffice\4\user\uno_packages\cache" -ErrorAction SilentlyContinue
+Remove-Item "$env:TEMP\freearc_debug.log" -ErrorAction SilentlyContinue
+Remove-Item "C:\Users\Lenovo\Documents\*.odtarc" -ErrorAction SilentlyContinue
+cd C:\Users\Lenovo\Documents\openoffice\oxt-freearc
+$c = Get-Content -Raw -Encoding UTF8 ".\build.ps1"
+Set-Content -Path ".\build.ps1" -Value $c -Encoding UTF8
+.\build.ps1
+
+Да, абсолютно! И самое приятное: вы уже делаете именно это. Ваш плагин (.oxt) — это и есть расширение для готового, штатного OpenOffice. Вам не нужно пересобирать сам AOO. Ваша текущая архитектура («ODT без сжатия → FreeArc → .odtarc») — это золотой стандарт для такой задачи.
+
+Почему это лучший подход:
+
+Совместимость: Внутри .odtarc лежит настоящий, валидный ODT-файл. mimetype в нём лежит первым и несжатым, потому что этот ZIP создал сам OpenOffice, а не вы вручную.
+
+Простота: Вам не нужно писать код для сборки XML обратно в ZIP. Вы просто распаковываете архив и получаете готовый .odt.
+
+Надёжность: Если FreeArc добавит recovery record (18%), вы защитите весь документ целиком, а не отдельные XML-файлы.
+
+Всё, что вам осталось сделать — это правильно вернуть распакованный ODT обратно в OpenOffice внутри функции importImpl.
+
+🛠️ Как должен работать importImpl (пошагово)
+Вы получаете .odtarc.
+
+Сохраняете его во временную папку.
+
+Запускаете Arc.exe x temp.odtarc. В папке появляется temp.odt.
+
+Главный шаг: Вы должны вызвать стандартный фильтр OpenOffice (например, writer8), передав ему путь к этому temp.odt, и связать его с текущим документом.
+
+Вот пример кода, как это сделать правильно (замените вашу текущую логику возврата в importImpl на этот блок):
+
+cpp
+// 1. У вас есть URL распакованного ODT:
+rtl::OUString aTempOdtUrl = ...; // file:///C:/.../temp.odt
+
+// 2. Готовим MediaDescriptor для базового фильтра
+uno::Sequence< beans::PropertyValue > aArgs = aMediaDescriptor;
+bool bUrlReplaced = false;
+for (sal_Int32 i = 0; i < aArgs.getLength(); i++) {
+    if (aArgs[i].Name == "URL") {
+        aArgs[i].Value <<= aTempOdtUrl;
+        bUrlReplaced = true;
+    }
+}
+if (!bUrlReplaced) {
+    aArgs.realloc(aArgs.getLength() + 1);
+    aArgs[aArgs.getLength() - 1].Name = "URL";
+    aArgs[aArgs.getLength() - 1].Value <<= aTempOdtUrl;
+}
+
+// 3. Получаем стандартный фильтр (например, для Writer)
+// Вместо "writer8" можно использовать "calc8", "impress8" и т.д. в зависимости от типа документа
+uno::Reference< com::sun::star::document::XFilterFactory > xFilterFactory(
+    mxMSF->createInstance("com.sun.star.document.FilterFactory"),
+    uno::UNO_QUERY_THROW);
+uno::Sequence< beans::PropertyValue > aFilterProps = xFilterFactory->createFilter("writer8");
+
+// Ищем имя реализации (FilterService)
+rtl::OUString aFilterService;
+for (sal_Int32 i = 0; i < aFilterProps.getLength(); i++) {
+    if (aFilterProps[i].Name == "FilterService") {
+        aFilterProps[i].Value >>= aFilterService;
+    }
+}
+
+// Создаём экземпляр базового фильтра
+uno::Reference< com::sun::star::document::XFilter > xBaseFilter(
+    mxMSF->createInstance(aFilterService),
+    uno::UNO_QUERY_THROW);
+
+// 4. Связываем базовый фильтр с нашим целевым документом и запускаем
+uno::Reference< com::sun::star::document::XImporter > xImporter(xBaseFilter, uno::UNO_QUERY);
+if (xImporter.is()) {
+    xImporter->setTargetDocument(mxDoc); // mxDoc — документ, в который идёт загрузка
+}
+return xBaseFilter->filter(aArgs);
+💡 Два важных нюанса для полного счастья
+Сохранение без сжатия (Оптимизация):
+Чтобы FreeArc не сжимал уже сжатый ZIP, вы можете попросить OpenOffice сохранить временный ODT без сжатия. Для этого в exportImpl, перед вызовом storeToURL, добавьте в aStoreProps свойство:
+
+cpp
+aStoreProps.realloc(aStoreProps.getLength() + 1);
+aStoreProps[aStoreProps.getLength() - 1].Name = "Compression";
+aStoreProps[aStoreProps.getLength() - 1].Value <<= sal_Int32(0); // 0 = STORED
+Это сэкономит время и даст FreeArc больше данных для работы.
+
+Выбор правильного базового фильтра:
+Поскольку ваш плагин регистрирует разные расширения (.odtarc, .odsarc), в importImpl вам нужно определять, какой фильтр использовать. Проще всего посмотреть на MediaDescriptor, который вам передали (там будет FilterName = writer_FreeArc или подобное), и в зависимости от этого выбирать writer8, calc8 и т.д.
+
+Внедрив этот код делегирования, вы получите полностью рабочий цикл: сохранение → FreeArc → .odtarc → открытие → FreeArc → ODT → OpenOffice. Никаких пересборок AOO не потребуется.

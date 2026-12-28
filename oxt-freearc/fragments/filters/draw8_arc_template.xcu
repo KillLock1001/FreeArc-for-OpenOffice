@@ -1,0 +1,14 @@
+<!--
+  Copyright (c) 2026, KillLock. All rights reserved.
+  Licensed under the Communism Code License 1.0 (see LICENSE.txt).
+-->
+<node oor:name="draw8_arc_template" oor:op="replace">
+		<prop oor:name="Flags"><value>IMPORT EXPORT TEMPLATE ALIEN 3RDPARTYFILTER</value></prop>
+		<prop oor:name="UIComponent"/>
+		<prop oor:name="FilterService"><value>com.sun.star.comp.filter.FreeArcFilter</value></prop>
+		<prop oor:name="UserData"><value>draw8_template</value></prop>
+		<prop oor:name="FileFormatVersion"><value>0</value></prop>
+		<prop oor:name="Type"><value>draw8arc_template</value></prop>
+		<prop oor:name="TemplateName"/>
+		<prop oor:name="DocumentService"><value>com.sun.star.drawing.DrawingDocument</value></prop>
+	</node>

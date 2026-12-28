@@ -1,0 +1,282 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data oor:package="org.openoffice.TypeDetection" oor:name="Types"
+                    xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <node oor:name="Types"><node oor:name="calc8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.odsarc</value></prop>
+		<prop oor:name="Extensions"><value>odsarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.spreadsheet.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>calc8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Spreadsheet (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Calc 8 Arc</value></prop>
+	</node>
+<node oor:name="calc8arc_template" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.otsarc</value></prop>
+		<prop oor:name="Extensions"><value>otsarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.spreadsheet-template.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>calc8_arc_template</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Spreadsheet Template (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Calc 8 Arc Template</value></prop>
+	</node>
+<node oor:name="calc8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fods</value></prop>
+	<prop oor:name="Extensions"><value>fods</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.spreadsheet-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>calc8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Spreadsheet (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Calc 8 Flat</value></prop>
+</node>
+<node oor:name="calc8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodsarc</value></prop>
+	<prop oor:name="Extensions"><value>fodsarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.spreadsheet-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>calc8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Spreadsheet Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Calc 8 Flat Arc</value></prop>
+</node>
+<node oor:name="chart8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>private:factory/schart*</value></prop>
+		<prop oor:name="Extensions"><value>odcarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.chart.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>chart8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">Chart 8 (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Chart 8 Arc</value></prop>
+	</node>
+<node oor:name="chart8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodc</value></prop>
+	<prop oor:name="Extensions"><value>fodc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.chart-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>chart8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Chart (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Chart 8 Flat</value></prop>
+</node>
+<node oor:name="chart8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodcarc</value></prop>
+	<prop oor:name="Extensions"><value>fodcarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.chart-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>chart8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Chart Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Chart 8 Flat Arc</value></prop>
+</node>
+<node oor:name="draw8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.odgarc</value></prop>
+		<prop oor:name="Extensions"><value>odgarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.graphics.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>draw8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Drawing (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Draw 8 Arc</value></prop>
+	</node>
+<node oor:name="draw8arc_template" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.otgarc</value></prop>
+		<prop oor:name="Extensions"><value>otgarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.graphics-template.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>draw8_arc_template</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Drawing Template (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Draw 8 Arc Template</value></prop>
+	</node>
+<node oor:name="draw8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodg</value></prop>
+	<prop oor:name="Extensions"><value>fodg</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.graphics-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>draw8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Drawing (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Draw 8 Flat</value></prop>
+</node>
+<node oor:name="draw8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodgarc</value></prop>
+	<prop oor:name="Extensions"><value>fodgarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.graphics-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>draw8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Drawing Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Draw 8 Flat Arc</value></prop>
+</node>
+<node oor:name="impress8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.odparc</value></prop>
+		<prop oor:name="Extensions"><value>odparc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.presentation.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>impress8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Presentation (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Impress 8 Arc</value></prop>
+	</node>
+<node oor:name="impress8arc_template" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.otparc</value></prop>
+		<prop oor:name="Extensions"><value>otparc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.presentation-template.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>impress8_arc_template</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Presentation Template (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Impress 8 Arc Template</value></prop>
+	</node>
+<node oor:name="impress8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodp</value></prop>
+	<prop oor:name="Extensions"><value>fodp</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.presentation-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>impress8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Presentation (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Impress 8 Flat</value></prop>
+</node>
+<node oor:name="impress8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodparc</value></prop>
+	<prop oor:name="Extensions"><value>fodparc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.presentation-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>impress8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Presentation Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Impress 8 Flat Arc</value></prop>
+</node>
+<node oor:name="math8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.odfarc</value></prop>
+		<prop oor:name="Extensions"><value>odfarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.formula.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>math8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Formula (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Math 8 Arc</value></prop>
+	</node>
+<node oor:name="math8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodf</value></prop>
+	<prop oor:name="Extensions"><value>fodf</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.formula-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>math8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Formula (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Math 8 Flat</value></prop>
+</node>
+<node oor:name="math8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodfarc</value></prop>
+	<prop oor:name="Extensions"><value>fodfarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.formula-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>math8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Formula Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Math 8 Flat Arc</value></prop>
+</node>
+<node oor:name="star8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>private:factory/sdatabase*</value></prop>
+		<prop oor:name="Extensions"><value>odbarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.base.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>StarOffice_XML_Base_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Database (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>StarBase 8 Arc</value></prop>
+	</node>
+<node oor:name="writer8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.odtarc</value></prop>
+		<prop oor:name="Extensions"><value>odtarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.text.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>writer8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Text Document (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Writer 8 Arc</value></prop>
+	</node>
+<node oor:name="writer8arc_template" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.ottarc</value></prop>
+		<prop oor:name="Extensions"><value>ottarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.text-template.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>writer8_arc_template</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Text Template (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Writer 8 Arc Template</value></prop>
+	</node>
+<node oor:name="writer8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodt</value></prop>
+	<prop oor:name="Extensions"><value>fodt</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.text-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>writer8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Text Document (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Writer 8 Flat</value></prop>
+</node>
+<node oor:name="writer8_flat_arc" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fodtarc</value></prop>
+	<prop oor:name="Extensions"><value>fodtarc</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.text-flat-xml.arc</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>writer8_flat_arc</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Text Document Flat XML (FreeArc)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Writer 8 Flat Arc</value></prop>
+</node>
+  </node>
+</oor:component-data>

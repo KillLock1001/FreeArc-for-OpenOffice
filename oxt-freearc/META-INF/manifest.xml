@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE manifest:manifest PUBLIC "-//OpenOffice.org//DTD Manifest 1.0//EN" "Manifest.dtd">
+<manifest:manifest xmlns:manifest="http://openoffice.org/2001/manifest">
+  <manifest:file-entry manifest:full-path="/" manifest:media-type="application/vnd.sun.star.package-bundle"/>
+  <manifest:file-entry manifest:full-path="freearc.component" manifest:media-type="application/vnd.sun.star.uno-components"/>
+  <manifest:file-entry manifest:full-path="freearc.dll" manifest:media-type="application/x-msdownload"/>
+  <manifest:file-entry manifest:full-path="Arc.exe" manifest:media-type="application/x-executable"/>
+  <manifest:file-entry manifest:full-path="arc.ini" manifest:media-type="text/plain"/>
+  <manifest:file-entry manifest:full-path="arc.groups" manifest:media-type="text/plain"/>
+  <manifest:file-entry manifest:full-path="facompress.dll" manifest:media-type="application/x-msdownload"/>
+  <manifest:file-entry manifest:full-path="facompress_mt.dll" manifest:media-type="application/x-msdownload"/>
+  <manifest:file-entry manifest:full-path="unarc.exe" manifest:media-type="application/x-executable"/>
+  <manifest:file-entry manifest:full-path="TypeDetection-Types.xcu" manifest:media-type="application/vnd.sun.star.configuration-data"/>
+  <manifest:file-entry manifest:full-path="TypeDetection-Filter.xcu" manifest:media-type="application/vnd.sun.star.configuration-data"/>
+  <manifest:file-entry manifest:full-path="LICENSE.txt" manifest:media-type="text/plain"/>
+  <manifest:file-entry manifest:full-path="README.txt" manifest:media-type="text/plain"/>
+</manifest:manifest>

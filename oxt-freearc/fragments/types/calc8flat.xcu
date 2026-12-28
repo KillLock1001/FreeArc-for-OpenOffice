@@ -1,0 +1,12 @@
+<node oor:name="calc8_flat" oor:op="replace">
+	<prop oor:name="DetectService"/>
+	<prop oor:name="URLPattern"><value>*.fods</value></prop>
+	<prop oor:name="Extensions"><value>fods</value></prop>
+	<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.spreadsheet-flat-xml</value></prop>
+	<prop oor:name="Preferred"><value>false</value></prop>
+	<prop oor:name="PreferredFilter"><value>calc8_flat</value></prop>
+	<prop oor:name="UIName">
+		<value xml:lang="en-US">ODF Spreadsheet (Flat XML)</value>
+	</prop>
+	<prop oor:name="ClipboardFormat"><value>Calc 8 Flat</value></prop>
+</node>

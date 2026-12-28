@@ -1,0 +1,16 @@
+<!--
+  Copyright (c) 2026, KillLock. All rights reserved.
+  Licensed under the Communism Code License 1.0 (see LICENSE.txt).
+-->
+<node oor:name="writer8arc" oor:op="replace">
+		<prop oor:name="DetectService"/>
+		<prop oor:name="URLPattern"><value>*.odtarc</value></prop>
+		<prop oor:name="Extensions"><value>odtarc</value></prop>
+		<prop oor:name="MediaType"><value>application/vnd.oasis.opendocument.text.arc</value></prop>
+		<prop oor:name="Preferred"><value>false</value></prop>
+		<prop oor:name="PreferredFilter"><value>writer8_arc</value></prop>
+		<prop oor:name="UIName">
+			<value xml:lang="en-US">ODF Text Document (FreeArc)</value>
+		</prop>
+		<prop oor:name="ClipboardFormat"><value>Writer 8 Arc</value></prop>
+	</node>
