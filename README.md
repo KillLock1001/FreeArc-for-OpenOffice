@@ -1,0 +1,2 @@
+# FreeArc-for-OpenOffice
+The add-on allows, on Windows from XP to 11, saving in FOD and FODXARC formats with compression into a "FreeArc archive; protection 18%, compression best. There is no compatibility of the add-on with LibreOffice; and no support for the OS BSD, Linux, because LibreOffice has different connection points and FreeArc is compiled for Windows.
